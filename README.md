@@ -12,6 +12,10 @@ El objetivo es probar los enfoques de tipo inferencial y predictivo de un modelo
   2. Preparación de los datos.
   3. Modelo con enfoque inferencial.
   4. Modelo con enfoque predictivo.
+     
+- Documentación dataset:
+  1. [seaborn.load_dataset](https://seaborn.pydata.org/generated/seaborn.load_dataset.html)
+  2. [seaborn data repositorio](https://github.com/mwaskom/seaborn-data)
 
 # Detalle:
 
